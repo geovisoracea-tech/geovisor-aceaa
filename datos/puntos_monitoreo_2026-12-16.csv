@@ -1,0 +1,22 @@
+﻿id,tipo_presion,comunidad,descripcion,fecha,prioridad,origen,territorio,comunidad_cercana,km_comunidad_cercana,lon,lat
+P-001,Avasallamiento / asentamiento ilegal,COMUNIDAD MACAHUA,AVASALLAMIENTO POR TIERRAS,2026-10-28,Media,Taller participativo,Tacana I,ALTO SATARIAPO,3.61,-68.263378,-13.807076
+P-002,Avasallamiento / asentamiento ilegal,COMUNIDAD SANTA ROSA DE MARAVILLA,AVASALLAMIENTO POR TIERRAS,2026-10-28,Media,Taller participativo,Tacana I,SANTA ROSA DE MARAVILLA,1.78,-67.993011,-13.940648
+P-003,Quema sin autorización,COMUNIDAD SANTA ROSA DE MARAVILLA,QUEMAS,2026-10-28,Media,Taller participativo,Tacana I,SANTA ROSA DE MARAVILLA,1.84,-68.021679,-13.949145
+P-004,Avasallamiento / asentamiento ilegal,COMUNIDAD TEQUEJE,AVASALLAMIENTO DE TIERRAS,2026-10-28,Media,Taller participativo,Tacana I,COMUNIDAD CAMPESINA AGROPECUARIA SOLFERINA,18.04,-67.701874,-13.675678
+P-005,Avasallamiento / asentamiento ilegal,COMUNIDAD SAN ANTONIO DE TEQUEJE,AVASALLAMIENTO DE TIERRAS,2026-10-28,Media,Taller participativo,Tacana I,VILLA FATIMA,16.81,-67.528839,-13.71804
+P-014,Tala ilegal,COMUNIDAD VILLA ALCIRA,TALA ILEGAL E INCENDIOS,2026-10-28,Media,Taller participativo,Tacana I,SAN BUENAVENTURA,3.38,-67.576046,-14.43468
+P-015,Otra presión,COMUNIDAD ALTAMARANI,CACERIA ILEGAL,2026-10-28,Media,Taller participativo,Tacana I,COMUNIDAD EL PORVENIR,9.33,-67.663422,-14.237929
+P-006,Minería,COMUNIDAD BUENA VISTA,"MINERIA, BOMBA, LABADERO",2026-10-28,Media,Taller participativo,Fuera de los tres territorios,BUENA VISTA,1.44,-67.556219,-14.375823
+P-007,Avasallamiento / asentamiento ilegal,COMUNIDAD TUMUPASA,AVASALLAMIENTO DE TIERRAS,2026-10-28,Media,Taller participativo,Tacana I,TUMUPASA,3.86,-67.915077,-14.177189
+P-009,Avasallamiento / asentamiento ilegal,ASUNCION DEL QUIQUIBEY,DESMONTE Y SEMBRADIOS,2026-10-29,Media,Taller participativo,CRTM,INDIGENA ECOLOGICO TOREWA,15.16,-67.621536,-14.882414
+P-010,Avasallamiento / asentamiento ilegal,SAN LUIS GRANDE,DESMONTE Y  SIEMBRA,2026-10-29,Media,Taller participativo,CRTM,MOCHANE,12.52,-67.532959,-15.087373
+P-011,Avasallamiento / asentamiento ilegal,SAN LUIS GRANDE,Avasallamiento / asentamiento ilegal,2026-10-29,Media,Taller participativo,CRTM,TSIMANE MOSETEN SAN LUIS GRANDE,11.34,-67.354603,-15.034162
+P-012,Avasallamiento / asentamiento ilegal,SAN LUIS GRANDE,DESMONTE Y SIEMBRA,2026-10-29,Media,Taller participativo,CRTM,EDEN,11.29,-67.248001,-15.072455
+P-013,Minería,MOTACUSAL,LAVADO DE MINERAL,2026-10-29,Media,Taller participativo,CRTM,SAN MARCOS,6.95,-67.149467,-15.206675
+P-016,Tala ilegal,MOTACUSAL,"DESMONTE, TALA Y AVASALLAMIENTO",2026-10-30,Media,Taller participativo,CRTM,COMUNIDAD AGROECOLOGICA UNIFICADA SAN IGNACIO BOQUERON,5.38,-67.223883,-15.364315
+P-008,Minería,ASUNCION DEL QUIQUIBEY,Minería,2026-10-29,Media,Taller participativo,Fuera de los tres territorios,ORIGINARIA CHUSHUARA,2.07,-67.728653,-15.017749
+P-03B96,Minería,pueblo indigena uchuopiamonas,posible mineria,2026-10-26,Media,Taller participativo,San José de Uchupiamonas,MANANTIAL,17.89,-68.356934,-13.931318
+P-2BD52,Minería,pueblo indigena uchuopiamonas,trabajos de interior mina,2026-10-26,Baja,Taller participativo,San José de Uchupiamonas,SAN JOSE DE UCHUPIAMONAS,30.43,-68.315735,-14.108474
+P-66B48,Tala ilegal,Pueblo indígena Uchupiamonas,semi mecanizada,2026-10-26,Media,Taller participativo,San José de Uchupiamonas,EL CEBU,10.67,-68.216901,-13.907594
+P-991F8,Avasallamiento / asentamiento ilegal,pueblo indigena uchuopiamonas,tala ilegal,2026-10-26,Media,Taller participativo,Fuera de los tres territorios,COMUNIDAD ALTO SAN ISIDRO,18.89,-67.682648,-14.555437
+P-EEFD3,Minería,COMUNIDAD BELLA ALTURA,Identificación de Minería en el rio Tequeje,2026-12-09,Media,Taller participativo,Tacana I,EL CEBU,9.27,-68.178113,-13.88331
